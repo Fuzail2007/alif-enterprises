@@ -1,0 +1,10 @@
+@import "tailwindcss";
+:root{--green:#173d2e;--green2:#214b39;--gold:#c6a15b;--cream:#f7f4ec;--ink:#1e2922;--muted:#68736b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{text-decoration:none;color:inherit}button,input,textarea,select{font:inherit}
+.serif{font-family:Georgia,'Times New Roman',serif}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:3px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:.2s}
+.btn-gold{background:var(--gold);color:#172b20}.btn-gold:hover{background:#d6b875;transform:translateY(-2px)}
+.btn-outline{border:1px solid #c8b98f;color:#fff}.btn-outline:hover{background:#ffffff15}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.card{background:#fff;border:1px solid #e9e4d8}.field{width:100%;padding:12px 13px;border:1px solid #dcd6c9;background:white;border-radius:3px;outline:none}.field:focus{border-color:var(--green)}
