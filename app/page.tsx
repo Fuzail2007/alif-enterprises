@@ -9,7 +9,7 @@ return <><Header/><main>
 <div className="hidden md:block"><div className="border border-[#d6b875]/50 p-3"><img
   src="/images/products/almonds.jpg"
   alt="Premium almonds by ALIF ENTERPRISES"
-  className="h-[410px] w-full object-cover"
+  className="h-[460px] w-full object-cover"
 /><div className="mt-3 flex justify-between px-2 pb-1 text-[10px] uppercase tracking-[.2em] text-[#d6b875]"><span>Selected with care</span><span>ALIF ENTERPRISES</span></div></div></div></div></section>
 <div className="border-b border-[#e5dfd2] bg-white"><div className="container grid gap-5 py-7 sm:grid-cols-3"><div className="flex items-center gap-3"><PackageCheck className="text-[#a1844b}"/><div><b className="block text-sm text-[#173d2e]">Bulk-ready catalogue</b><span className="text-xs text-[#68736b]">Products for business buyers</span></div></div><div className="flex items-center gap-3"><Handshake className="text-[#a1844b}"/><div><b className="block text-sm text-[#173d2e]">Direct quotations</b><span className="text-xs text-[#68736b]">Current rates on enquiry</span></div></div><div className="flex items-center gap-3"><Truck className="text-[#a1844b}"/><div><b className="block text-sm text-[#173d2e]">Supply enquiries</b><span className="text-xs text-[#68736b]">Discuss your quantity needs</span></div></div></div></div>
 <ProductCatalogue/>
